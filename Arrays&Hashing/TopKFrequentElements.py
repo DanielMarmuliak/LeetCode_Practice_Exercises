@@ -1,3 +1,4 @@
+# Level: medium
 class Solution(object):
     def topKFrequent(self, nums, k):
         dic = {}

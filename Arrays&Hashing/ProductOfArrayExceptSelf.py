@@ -1,3 +1,4 @@
+# Level: medium
 class Solution(object):
     def productExceptSelf(self, nums):
         """
